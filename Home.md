@@ -1,0 +1,22 @@
+# Echoes of the Asylum
+
+**Status:** Pré-Alfa  
+**Versão Atual:** V0.7  
+
+Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico e sobrevivência em primeira pessoa.  
+Aqui você encontra informações sobre a história, mecânicas, desenvolvimento e muito mais.  
+
+👉 [Baixar última versão](link_do_download)
+
+## Navegação
+- [Visão Geral](./Visao-Geral)
+- [Contexto do Game](./Contexto-do-Game)
+- [Objetos](./Objetos)
+- [Conflitos e Soluções](./Conflitos-e-Solucoes)
+- [Inteligência Artificial](./Inteligencia-Artificial)
+- [Fluxo do Game](./Fluxo-do-Game)
+- [Controles](./Controles)
+- [Variações de Jogo](./Variacoes-de-Jogo)
+- [Glossário](./Glossario)
+- [Referências](./Referencias)
+
