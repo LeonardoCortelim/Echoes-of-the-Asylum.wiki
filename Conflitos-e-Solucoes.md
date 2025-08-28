@@ -1,4 +1,4 @@
-# Conflitos e Soluções
+# Conflitos e Soluções Do Jogo
 
 O jogador enfrentará:
 
