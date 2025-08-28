@@ -15,7 +15,7 @@ Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico
 - [Objetos](./Objetos)
 - [Conflitos e Soluções](./Conflitos-e-Solucoes)
 - [Inteligência Artificial](./Inteligencia-Artificial)
-- [Fluxo do Jogo](./Fluxo-do-Jogo)
+- [Fluxo do Game](./Fluxo-do-Game)
 - [Controles](./Controles)
 - [Variações de Jogo](./Variacoes-de-Jogo)
 - [Glossário](./Glossario)
