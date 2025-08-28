@@ -1,4 +1,4 @@
-# Visão Geral
+# Visão Geral Do Jogo
 
 ## Resumo
 Santa Dália – Ecos do Asilo é um jogo de terror psicológico e sobrevivência em primeira pessoa.  
