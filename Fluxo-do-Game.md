@@ -1,4 +1,4 @@
-# Fluxo do Game
+# Fluxo do Jogo
 
 ## Fase 1 – O Despertar
 - Alex acorda transtornado em uma das camas do hospital, sem lembrar como chegou lá.  
