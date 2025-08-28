@@ -1,4 +1,4 @@
-# Inteligência Artificial
+# Inteligência Artificial Do Jogo
 
 ## Inimigos Humanos
 - Patrulham zonas específicas  
