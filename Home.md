@@ -6,7 +6,7 @@
 Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico e sobrevivência em primeira pessoa.  
 Aqui você encontra informações sobre a história, mecânicas, desenvolvimento e muito mais.  
 
-👉 [Baixar última versão](link_do_download)
+👉 [Baixar última versão](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/releases)
 
 ## Navegação
 - [Visão Geral](./Visao-Geral)
