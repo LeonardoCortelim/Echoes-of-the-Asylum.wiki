@@ -20,3 +20,12 @@ Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico
 - [Variações de Jogo](./Variacoes-de-Jogo)
 - [Glossário](./Glossario)
 - [Referências](./Referencias)
+
+![Meu jogo](https://image2url.com/images/1756351300612-fdff1b7f-bc15-4021-b69a-1db6e767eed4.png)
+![Meu jogo](https://image2url.com/images/1756351161610-426683c7-b845-49eb-93b3-cbf3d4aad223.png)
+![Meu jogo](https://image2url.com/images/1756351379154-e40248f2-5810-41b9-90f3-a3cf451851b2.png)
+![Meu jogo](https://image2url.com/images/1756351418879-bb1880a9-49d9-4838-ad32-ca0f833b3c9a.png)
+
+
+
+
