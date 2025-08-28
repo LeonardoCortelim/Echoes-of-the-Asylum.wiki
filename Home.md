@@ -1,25 +1,24 @@
 # Echoes of the Asylum
 
-**Status:** Pré-Alfa  
-**Versão Atual:** V0.7 
+**Status:** Pre-Alpha  
+**Current Version:** V0.7  
 
-Idioma / Language:
-🇧🇷 [Português](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/) | 🇺🇸 [English]()
+Language / Idioma:  
+🇧🇷 [Portuguese](Home-PT) | 🇺🇸 English
 
-Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico e sobrevivência em primeira pessoa.  
-Aqui você encontra informações sobre a história, mecânicas, desenvolvimento e muito mais.  
+Welcome to the **Echoes of the Asylum Wiki** — a psychological horror and survival first-person game.  
+Here you will find detailed information about the story, gameplay, development, and more.  
 
-👉 [Baixar última versão](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/releases)
+👉 [Download the latest version](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/releases)
 
-## Navegação
-- [Visão Geral](./Visao-Geral)
-- [Contexto do Game](./Contexto-do-Game)
-- [Objetos](./Objetos)
-- [Conflitos e Soluções](./Conflitos-e-Solucoes)
-- [Inteligência Artificial](./Inteligencia-Artificial)
-- [Fluxo do Game](./Fluxo-do-Game)
-- [Controles](./Controles)
-- [Variações de Jogo](./Variacoes-de-Jogo)
-- [Glossário](./Glossario)
-- [Referências](./Referencias)
-
+## Navigation
+- [Overview](Overview-EN)
+- [Game Context](Game-Context-EN)
+- [Objects](Objects-EN)
+- [Conflicts and Solutions](Conflicts-and-Solutions-EN)
+- [Artificial Intelligence](Artificial-Intelligence-EN)
+- [Game Flow](Game-Flow-EN)
+- [Controls](Controls-EN)
+- [Game Variations](Game-Variations-EN)
+- [Glossary](Glossary-EN)
+- [References](References-EN)
