@@ -1,4 +1,4 @@
-# Contexto do Game
+# Contexto do Jogo
 
 ## Eventos Anteriores
 O Hospital Psiquiátrico Santa Dália funcionou entre 1942 e 1967. Era referência em 
