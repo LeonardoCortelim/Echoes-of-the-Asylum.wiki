@@ -3,7 +3,7 @@
 **Status:** Pré-Alfa  
 **Versão Atual:** V0.8
 
-Язык / Language: 🇧🇷 [Português](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/) | 🇺🇸 [English](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/Home%E2%80%90En) | 🇷🇺 [Русский](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/Home%E2%80%90Ru)
+Lingua / Language: 🇧🇷 [Português](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/) | 🇺🇸 [English](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/Home%E2%80%90En) | 🇷🇺 [Русский](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/Home%E2%80%90Ru)
  
 
 Bem-vindo à Wiki de **Echoes of the Asylum** — um jogo de terror psicológico e sobrevivência em primeira pessoa. Aqui você encontra informações sobre a história, mecânicas, desenvolvimento e muito mais.  
