@@ -1,7 +1,7 @@
 # Echoes of the Asylum
 
 **Status:** Pre-Alpha  
-**Current Version:** V0.8
+**Current Version:** V0.9
 
 Lingua / Language: 🇧🇷 [Português](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/) | 🇺🇸 [English](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/Home%E2%80%90En) | 🇷🇺 [Русский](https://github.com/LeonardoCortelim/Echoes-of-the-Asylum/wiki/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F)
 
